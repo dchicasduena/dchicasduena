@@ -1,4 +1,4 @@
-# [david chicas](https://davidchicas.me)
+# [david chicas](https://davidchicas.dev)
 
 ## about me
 software developer in st. john's, newfoundland
